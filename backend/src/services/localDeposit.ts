@@ -551,3 +551,10 @@ export async function simulateLocalDeposit(
   await simulateSep6BankTransfer(booking.anchorDepositId, amount, { fetchImpl: deps.fetchImpl });
   return pollLocalDeposit(db, bookingId, walletAddress, deps);
 }
+
+function toTwoDecimalPlaces(amount: string): string {
+  return amount;
+}
+function toTwoDecimalPlaces(amount: string): string {
+  return amount;
+}
